@@ -55,7 +55,7 @@ namespace Emni
 
 
             Form2 f2 = new Form2();
-            f2.label1.Text = "Helloooooooooooooo";
+            f2.label1.Text = "Helloooooooooooooo Tonmoy welcome to aiub";
             f2.Show();
             
         }
